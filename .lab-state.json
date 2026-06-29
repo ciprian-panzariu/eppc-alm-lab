@@ -4,5 +4,8 @@
   "txcAuth": "deliah.avila@ngtraining1.onmicrosoft.com",
   "solutionName": "WarehouseManagement",
   "publisherName": "ALMLab",
-  "publisherPrefix": "almlab"
+  "publisherPrefix": "almlab",
+  "repo": "ciprian-panzariu/eppc-alm-lab",
+  "mainRulesetId": 18265995,
+  "mainRulesetName": "alm-lab-main-protection"
 }
